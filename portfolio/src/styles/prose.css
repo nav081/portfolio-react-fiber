@@ -1,0 +1,17 @@
+/* src/styles/prose.css */
+.prose p {
+  margin: 0 0 16px;
+  color: var(--fg);
+}
+.prose p + p {
+  color: var(--muted);
+}
+.prose strong { color: var(--fg); font-weight: 600; }
+.prose a { color: var(--fg); text-decoration: underline; text-decoration-thickness: 1px; }
+.prose blockquote {
+  margin: 16px 0;
+  padding-left: 16px;
+  border-left: 2px solid rgba(255,255,255,0.12);
+  color: var(--muted);
+  font-style: italic;
+}
